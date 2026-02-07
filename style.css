@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* PASSWORD BOX */
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    width: 300px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.login-box button {
+    padding: 10px;
+    width: 100%;
+    background: #e11d48;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#error {
+    color: red;
+    margin-top: 10px;
+}
+
+/* ROSE DAY */
+.rose-day {
+    text-align: center;
+    color: #7f1d1d;
+}
+
+.rose-day {
+    text-align: center;
+    color: #7f1d1d;
+    opacity: 0;            /* start invisible */
+    transition: opacity 1.5s ease-in-out; /* smooth fade */
+}
+
+.rose-day.visible {
+    opacity: 1;            /* fade to visible */
+}
+
+
+/* BEAR */
+.bear {
+    position: relative;
+    width: 180px;
+    height: 200px;
+    margin: 30px auto;
+    animation: bounce 2s infinite ease-in-out; /* Bear bounce */
+}
+
+.face {
+    background: #c08457;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    position: absolute;
+    left: 10px;
+    top: 20px;
+}
+
+.ear {
+    background: #c08457;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+}
+
+.ear.left { left: 0; }
+.ear.right { right: 0; }
+
+.eye {
+    width: 12px;
+    height: 12px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 60px;
+}
+
+.eye.left { left: 50px; }
+.eye.right { right: 50px; }
+
+.nose {
+    width: 20px;
+    height: 15px;
+    background: #3f1d0b;
+    border-radius: 50%;
+    position: absolute;
+    top: 85px;
+    left: 70px;
+}
+
+.mouth {
+    width: 40px;
+    height: 20px;
+    border-bottom: 3px solid #3f1d0b;
+    border-radius: 0 0 40px 40px;
+    position: absolute;
+    top: 95px;
+    left: 60px;
+}
+
+/* ROSE */
+.rose {
+    font-size: 40px;
+    position: absolute;
+    bottom: -10px;
+    left: 70px;
+    animation: spin 3s linear infinite; /* Rose spin */
+}
+
+.message {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* ANIMATIONS */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Rose Day</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PASSWORD SCREEN -->
+<div class="login-box" id="loginBox">
+    <h2>Enter Password 🌹</h2>
+    <input type="password" id="passwordInput" placeholder="Password">
+    <button onclick="checkPassword()">Unlock</button>
+    <p id="error"></p>
+</div>
+
+<!-- ROSE DAY CONTENT -->
+<div class="rose-day hidden" id="roseDay">
+    <h1>🌹 Happy Rose Day 🌹</h1>
+
+    <div class="bear">
+        <div class="ear left"></div>
+        <div class="ear right"></div>
+        <div class="face">
+            <div class="eye left"></div>
+            <div class="eye right"></div>
+            <div class="nose"></div>
+            <div class="mouth"></div>
+        </div>
+        <div class="rose">🌹</div>
+    </div>
+
+    <p class="message">
+        This rose is for you,<br>
+        to remind you how special you are 💖
+    </p>
+</div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="audio/7eea7a62-f4be-419c-af79-c2fa864811bf.mp3" type="audio/mpeg">
+
+    Your browser does not support the audio element.
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
